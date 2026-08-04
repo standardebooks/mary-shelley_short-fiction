@@ -60,7 +60,7 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:genre">Shorts</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<dc:abstract>A collection of short fiction by Mary Shelley, ordered by date of publication.</dc:abstract>
+		<meta property="schema:abstract">A collection of short fiction by Mary Shelley, ordered by date of publication.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/mary-shelley"&gt;Mary Shelley&lt;/a&gt; is best known for her novel &lt;i&gt;&lt;a href="https://standardebooks.org/ebooks/mary-shelley/frankenstein"&gt;Frankenstein&lt;/a&gt;&lt;/i&gt;, but she also wrote several other works of fiction and nonfiction. This edition contains most of Shelley’s works of short fiction, published primarily in periodical and annuals.&lt;/p&gt;
 			&lt;p&gt;The stories in this collection deal with themes of love, family, and grief. Shelley’s modern reputation rests largely on &lt;i&gt;Frankenstein&lt;/i&gt;, but most of these stories don’t involve the supernatural at all, instead focusing on more human endeavors and the suffering caused by love and desire.&lt;/p&gt;

@@ -31,30 +31,30 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">English fiction--19th century</dc:subject>
-		<dc:subject id="subject-2">Short stories, English</dc:subject>
-		<dc:subject id="subject-3">Fathers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-4">Guilt--Fiction</dc:subject>
-		<dc:subject id="subject-5">Incest--Fiction</dc:subject>
-		<dc:subject id="subject-6">Fathers and sons--Fiction</dc:subject>
-		<dc:subject id="subject-7">Social classes--Fiction</dc:subject>
-		<dc:subject id="subject-8">Husband and wife--Fiction</dc:subject>
-		<dc:subject id="subject-9">Naples (Kingdom)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Short stories, English</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Fathers and daughters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Guilt--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Incest--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Fathers and sons--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
+		<dc:subject id="subject-7">Social classes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Husband and wife--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
+		<dc:subject id="subject-9">Naples (Kingdom)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
